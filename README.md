@@ -44,3 +44,8 @@ Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `
   - `PART02.C`: /* (sic) Returning the void call prevents BC from merging distinct callback exits. */
   - `PART02.C`: /* (sic) Keep the backward edge into the wait block; a structured do-while adds six application-code bytes with BC 4.52 -Ob. */
 - **256-Line DOS Testing (`node-cap-retest`):** Scales cleanly to 256/256 concurrent addon entries.
+
+## Release Notes (Patched / Dual-Platform)
+
+See [`RELEASE_NOTES.md`](./RELEASE_NOTES.md) for the full sysop changelog, bug fixes, and DOS/NT design choices.
+- **DOS 16-bit Player File Seek Wrap (`F1`):** Fixed `write_record()` and `read_record()` in `dos/src/part01.c` to compute `(long)size * (long)index` instead of 16-bit `unsigned`, preventing player file corruption once player index reaches 278 (`278 * 236 = 65,608 > 65,535`).
