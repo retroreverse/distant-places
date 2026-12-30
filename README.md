@@ -27,3 +27,16 @@ python3 build.py --target utils  # support utilities only
 ```
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
+
+## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+
+> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+
+- **Preserved original bugs / `(sic)` quirks:**
+  - `PART01.C`: /* (sic) Restart crosses the nested copy loops; keep the direct backward branch to their shared initialization. */
+  - `PART01.C`: /* (sic) Single-character matches enter the shared writeback block inside the longer-match branch; duplicating that block changes BC 4.52 co
+  - `PART01.C`: /* (sic) Empty callback retains the original register references. */
+  - `PART02.C`: /* (sic) Zero wait skips the clock call and state reset, entering the shared open block inside the elapsed-wait branch. */
+  - `PART02.C`: /* (sic) Returning the void call prevents BC from merging distinct callback exits. */
+  - `PART02.C`: /* (sic) Keep the backward edge into the wait block; a structured do-while adds six application-code bytes with BC 4.52 -Ob. */
+
