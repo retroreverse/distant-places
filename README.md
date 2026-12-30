@@ -32,6 +32,10 @@ Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `
 
 > Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
 
+- **Obsidian DOS vs. NT Audit Findings (P0/P1/P2):**
+  - **P1 (DOS `F1`, fixed in NT):** 16-bit player-record seek offset wraps at index 278 (corrupting file).
+  - **P1 (Shared `S1`/`S2`/`S9`):** Per-user VDA transfer exceeds allocation by 3 bytes; stale `IGMLIST.DAT` registration triples accumulate; zero-divisor/remainder paths.
+  - **NT regression:** Signedness bug can reset daily quotas on high-bit date stamps.
 - **Preserved original bugs / `(sic)` quirks:**
   - `PART01.C`: /* (sic) Restart crosses the nested copy loops; keep the direct backward branch to their shared initialization. */
   - `PART01.C`: /* (sic) Single-character matches enter the shared writeback block inside the longer-match branch; duplicating that block changes BC 4.52 co
