@@ -1,0 +1,38 @@
+{
+  "cmp_returncode": 0,
+  "target_sha256": "9958716608c0626cc39e9bc448db26c849f2670b6f25014f3512be478ac927f8",
+  "candidate_sha256": "9958716608c0626cc39e9bc448db26c849f2670b6f25014f3512be478ac927f8",
+  "target_bytes": 45056,
+  "candidate_bytes": 45056,
+  "total_byte_diff": 0,
+  "pe_header_byte_diff": 0,
+  "sections": {
+    "CODE": {
+      "target_bytes": 31232,
+      "candidate_bytes": 31232,
+      "byte_diff": 0
+    },
+    "DATA": {
+      "target_bytes": 6656,
+      "candidate_bytes": 6656,
+      "byte_diff": 0
+    },
+    ".idata": {
+      "target_bytes": 2048,
+      "candidate_bytes": 2048,
+      "byte_diff": 0
+    },
+    ".edata": {
+      "target_bytes": 512,
+      "candidate_bytes": 512,
+      "byte_diff": 0
+    },
+    ".reloc": {
+      "target_bytes": 2560,
+      "candidate_bytes": 2560,
+      "byte_diff": 0
+    }
+  },
+  "timestamp": "0x9a8f233d",
+  "subsystem": 3
+}

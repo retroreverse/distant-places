@@ -1,0 +1,10 @@
+LIBRARY WGSERVER.EXE
+EXPORTS
+_imp_usrptr=_usrptr DATA
+_imp_usaptr=_usaptr DATA
+_imp_vdaptr=_vdaptr DATA
+_imp_usrnum=_usrnum DATA
+_imp_status=_status DATA
+_imp_margc=_margc DATA
+_imp_margv=_margv DATA
+_imp_input=_input DATA

@@ -1,0 +1,254 @@
+[
+  {
+    "name": "append_character",
+    "original_address": "0x0040115C"
+  },
+  {
+    "name": "copy_prefix",
+    "original_address": "0x0040117E"
+  },
+  {
+    "name": "copy_length",
+    "original_address": "0x0040119F"
+  },
+  {
+    "name": "file_exists",
+    "original_address": "0x004011BC"
+  },
+  {
+    "name": "append_file",
+    "original_address": "0x004011E4"
+  },
+  {
+    "name": "replace_text",
+    "original_address": "0x00401263"
+  },
+  {
+    "name": "save_daily",
+    "original_address": "0x004014C3"
+  },
+  {
+    "name": "write_record",
+    "original_address": "0x00401521"
+  },
+  {
+    "name": "read_record",
+    "original_address": "0x00401576"
+  },
+  {
+    "name": "load_daily",
+    "original_address": "0x004015CB"
+  },
+  {
+    "name": "initialize_igm",
+    "original_address": "0x0040165B"
+  },
+  {
+    "name": "enter_external",
+    "original_address": "0x00401A82"
+  },
+  {
+    "name": "game_input",
+    "original_address": "0x00401B7B"
+  },
+  {
+    "name": "idle_callback",
+    "original_address": "0x00402AE6"
+  },
+  {
+    "name": "print_expanded",
+    "original_address": "0x00402AE7"
+  },
+  {
+    "name": "expand_text",
+    "original_address": "0x00402B23"
+  },
+  {
+    "name": "ansi_sequence",
+    "original_address": "0x00403432"
+  },
+  {
+    "name": "color8",
+    "original_address": "0x0040360A"
+  },
+  {
+    "name": "color16",
+    "original_address": "0x00403664"
+  },
+  {
+    "name": "load_configuration",
+    "original_address": "0x0040370E"
+  },
+  {
+    "name": "printable_text",
+    "original_address": "0x00403B5F"
+  },
+  {
+    "name": "save_session_state",
+    "original_address": "0x00403BA4"
+  },
+  {
+    "name": "load_session_state",
+    "original_address": "0x00403C1F"
+  },
+  {
+    "name": "start_script",
+    "original_address": "0x00403C9A"
+  },
+  {
+    "name": "reset_script_variables",
+    "original_address": "0x00403F6E"
+  },
+  {
+    "name": "continue_script",
+    "original_address": "0x0040401C"
+  },
+  {
+    "name": "print_script_prompt",
+    "original_address": "0x0040452B"
+  },
+  {
+    "name": "substring",
+    "original_address": "0x00404537"
+  },
+  {
+    "name": "execute_script_line",
+    "original_address": "0x0040458B"
+  },
+  {
+    "name": "interpolate_script_text",
+    "original_address": "0x004059AE"
+  },
+  {
+    "name": "execute_random_command",
+    "original_address": "0x00405E6D"
+  },
+  {
+    "name": "random_reward_fraction",
+    "original_address": "0x00405F54"
+  },
+  {
+    "name": "gold_reward_for_level",
+    "original_address": "0x00405FC8"
+  },
+  {
+    "name": "experience_reward_for_level",
+    "original_address": "0x00406072"
+  },
+  {
+    "name": "execute_value_command",
+    "original_address": "0x00406118"
+  },
+  {
+    "name": "execute_value_comparison",
+    "original_address": "0x004063CC"
+  },
+  {
+    "name": "copy_script_string",
+    "original_address": "0x004065FF"
+  },
+  {
+    "name": "assign_script_string",
+    "original_address": "0x00406686"
+  },
+  {
+    "name": "slice_script_string",
+    "original_address": "0x00406763"
+  },
+  {
+    "name": "compare_script_strings",
+    "original_address": "0x00406884"
+  },
+  {
+    "name": "print_command_prompt",
+    "original_address": "0x00406A95"
+  },
+  {
+    "name": "start_initial_script",
+    "original_address": "0x00406C8C"
+  },
+  {
+    "name": "save_player_record",
+    "original_address": "0x00406CDD"
+  },
+  {
+    "name": "load_sysop_settings",
+    "original_address": "0x00406D37"
+  },
+  {
+    "name": "save_sysop_settings",
+    "original_address": "0x00406EF6"
+  },
+  {
+    "name": "registration_checksum",
+    "original_address": "0x00406FA4"
+  },
+  {
+    "name": "show_sysop_settings",
+    "original_address": "0x00407117"
+  },
+  {
+    "name": "show_player_statistics",
+    "original_address": "0x004072C4"
+  },
+  {
+    "name": "comma_number",
+    "original_address": "0x004076CD"
+  },
+  {
+    "name": "date_text",
+    "original_address": "0x004077D2"
+  },
+  {
+    "name": "time_text",
+    "original_address": "0x004077F3"
+  },
+  {
+    "name": "trim_name",
+    "original_address": "0x004078EA"
+  },
+  {
+    "name": "strip_name_color",
+    "original_address": "0x00407966"
+  },
+  {
+    "name": "case_name",
+    "original_address": "0x004079E2"
+  },
+  {
+    "name": "replace_name",
+    "original_address": "0x00407B38"
+  },
+  {
+    "name": "append_name",
+    "original_address": "0x00407D49"
+  },
+  {
+    "name": "prepend_name",
+    "original_address": "0x00407F5A"
+  },
+  {
+    "name": "alltrim",
+    "original_address": "0x0040816B"
+  },
+  {
+    "name": "removecolor",
+    "original_address": "0x004081A6"
+  },
+  {
+    "name": "ucase",
+    "original_address": "0x004081FE"
+  },
+  {
+    "name": "lcase",
+    "original_address": "0x00408254"
+  },
+  {
+    "name": "ocase",
+    "original_address": "0x004082AA"
+  },
+  {
+    "name": "mcase",
+    "original_address": "0x0040834D"
+  }
+]

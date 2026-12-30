@@ -1,0 +1,50 @@
+{
+  "target_sha256": "9958716608c0626cc39e9bc448db26c849f2670b6f25014f3512be478ac927f8",
+  "candidate_sha256": "6977ff9cba42ba9bf9bb3d4db1606db3ec7c983aae6b9bbfc3eecf7573bad4ed",
+  "target_size": 45056,
+  "candidate_size": 40960,
+  "code_target_size": 31232,
+  "code_candidate_size": 31232,
+  "code_byte_differences": 28913,
+  "whole_byte_differences": 39379,
+  "target_timestamp": "0x9a8f233d",
+  "candidate_timestamp": "0x3dee5d93",
+  "target_imports": [
+    [
+      "cw3220mt.DLL",
+      38
+    ],
+    [
+      "KERNEL32.dll",
+      3
+    ],
+    [
+      "WGSERVER.EXE",
+      34
+    ],
+    [
+      "GALGSBL.dll",
+      5
+    ]
+  ],
+  "candidate_imports": [
+    [
+      "cw3220mt.DLL",
+      38
+    ],
+    [
+      "KERNEL32.dll",
+      3
+    ],
+    [
+      "WGSERVER.EXE",
+      26
+    ],
+    [
+      "GALGSBL.dll",
+      4
+    ]
+  ],
+  "mcase_target_zero_tail": 1,
+  "mcase_candidate_zero_tail": 6
+}

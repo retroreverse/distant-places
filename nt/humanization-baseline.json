@@ -1,0 +1,50 @@
+{
+  "files": 79,
+  "counts": {
+    "sub": {
+      "occurrences": 191,
+      "lines": 169,
+      "distinct": 39
+    },
+    "routine": {
+      "occurrences": 97,
+      "lines": 97,
+      "distinct": 11
+    },
+    "loc": {
+      "occurrences": 0,
+      "lines": 0,
+      "distinct": 0
+    },
+    "g": {
+      "occurrences": 0,
+      "lines": 0,
+      "distinct": 0
+    },
+    "dNN": {
+      "occurrences": 0,
+      "lines": 0,
+      "distinct": 0
+    },
+    "s": {
+      "occurrences": 0,
+      "lines": 0,
+      "distinct": 0
+    },
+    "args": {
+      "occurrences": 0,
+      "lines": 0,
+      "distinct": 0
+    },
+    "unknown_fields": {
+      "occurrences": 0,
+      "lines": 0,
+      "distinct": 0
+    },
+    "goto": {
+      "occurrences": 3,
+      "lines": 3,
+      "distinct": 3
+    }
+  }
+}

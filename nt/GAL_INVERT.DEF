@@ -1,0 +1,7 @@
+LIBRARY GALGSBL.dll
+EXPORTS
+    _btuclo
+    _btuinj
+    _btumil
+    _btuxnf
+    _imp_bturno=_bturno

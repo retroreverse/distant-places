@@ -1,0 +1,7 @@
+p:\c0phdll p:\fpdmy +
+COMBINED +
+DATA
+CXO-LORD.DLL
+CXO-LORD.MAP /m
+p:\phapi w:\galimp w:\gsblimp b:\lib\mathh /Twd /s /n
+CXO-LORD.DEF

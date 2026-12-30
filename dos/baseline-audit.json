@@ -1,0 +1,26 @@
+{
+  "data": {
+    "occurrences": 528,
+    "distinct": 118
+  },
+  "sub": {
+    "occurrences": 230,
+    "distinct": 35
+  },
+  "d": {
+    "occurrences": 672,
+    "distinct": 124
+  },
+  "p02_aliases": {
+    "occurrences": 392,
+    "distinct": 87
+  },
+  "unreferenced": {
+    "occurrences": 1,
+    "distinct": 1
+  },
+  "unknown": {
+    "occurrences": 2,
+    "distinct": 2
+  }
+}

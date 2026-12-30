@@ -1,0 +1,18 @@
+LIBRARY CWD_LORD
+EXPORTS
+    _init__cwd_lord=_initialize_igm @1
+    _make_time=_time_text @2
+    _make_date=_date_text @3
+    _stripit=_strip_name_color @4
+    _swapcase=_case_name @5
+    _string_beginswith=_append_name @6
+    _string_endswith=_replace_name @7
+    _string_inside=_prepend_name @8
+    _dotrim=_trim_name @9
+    _alltrim=_alltrim @10
+    _removecolor=_removecolor @11
+    _ucase=_ucase @12
+    _lcase=_lcase @13
+    _ocase=_ocase @14
+    _mcase=_mcase @15
+    __DebuggerHookData=__DebuggerHookData @16
