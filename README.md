@@ -43,4 +43,4 @@ Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `
   - `PART02.C`: /* (sic) Zero wait skips the clock call and state reset, entering the shared open block inside the elapsed-wait branch. */
   - `PART02.C`: /* (sic) Returning the void call prevents BC from merging distinct callback exits. */
   - `PART02.C`: /* (sic) Keep the backward edge into the wait block; a structured do-while adds six application-code bytes with BC 4.52 -Ob. */
-
+- **256-Line DOS Testing (`node-cap-retest`):** Scales cleanly to 256/256 concurrent addon entries.
