@@ -11,7 +11,7 @@ import re
 import pefile
 
 HERE = Path(__file__).resolve().parent
-TARGET = Path(os.environ.get('DP_NT_DLL', '/home/retroreverse/agent/dedos/research/nextgen-bbs/linux-live/byo-all/dp-extracted/CWD_LORD.DLL'))
+TARGET = Path(os.environ.get('DP_NT_DLL', os.path.join(os.environ.get('RETRO_WORKSPACE', '.'), 'research/nextgen-bbs/linux-live/byo-all/dp-extracted/CWD_LORD.DLL')))
 pe = pefile.PE(str(TARGET))
 data = next(section.get_data() for section in pe.sections if section.Name.rstrip(b'\0') == b'DATA')
 

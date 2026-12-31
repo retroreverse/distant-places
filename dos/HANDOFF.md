@@ -5,7 +5,7 @@ This is the authoritative status, superseding the historical experiment narrativ
 ## Reference and result
 
 Reference DLL (read-only):
-`/home/retroreverse/agent/dedos/research/wg2-dos-harness/modules/CXO-LORD-d2253921/CXO-LORD.DLL`
+`<toolchain-or-research-path>`
 
 Output: `CXO-LORD.DLL`, **56,090 bytes**.
 
@@ -15,12 +15,12 @@ The entire file matches, including the NE header, startup/application code, data
 
 ## Rebuild and verification
 
-Run from `/home/retroreverse/agent/dedos/reconstructions/distant-places-decomp`:
+Run from `<repo-path>`:
 
 ```sh
 python3 build/whole-dll/run.py
 python3 build/whole-dll/compare.py
-cmp -s /home/retroreverse/agent/dedos/research/wg2-dos-harness/modules/CXO-LORD-d2253921/CXO-LORD.DLL build/whole-dll/CXO-LORD.DLL
+cmp -s <toolchain-or-research-path> build/whole-dll/CXO-LORD.DLL
 python3 build/whole-dll/audit_sources.py
 python3 -m unittest discover -s build/whole-dll -p test_audit_sources.py -v
 sha256sum build/whole-dll/CXO-LORD.DLL

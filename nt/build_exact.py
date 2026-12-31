@@ -5,8 +5,8 @@ import subprocess
 import sys
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path.home().joinpath('agent/dedos')
-BC = Path.home().joinpath('agent/dedos/research/nt-gsbl/toolchain/BC5')
+ROOT = Path(os.environ.get('RETRO_WORKSPACE', '.'))
+BC = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/nt-gsbl/toolchain/BC5'
 
 def win(path):
     return 'Z:' + str(path.resolve()).replace('/', '\\')

@@ -1,5 +1,5 @@
 import os,subprocess,pathlib,sys
-p=pathlib.Path(__file__).resolve().parent; base=pathlib.Path.home().joinpath('agent/dedos/research')
+p=pathlib.Path(__file__).resolve().parent; base=pathlib.Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research'
 # Clean both generated source and compiled output: stale objects must never mask a compiler failure.
 for stale in ('APPHEAD.C','DATA.C','RECORDS.H','COMMON.H','DISTANT.H','COMBINED.C','PART01.C','PART02.C','PART03.C','COMBINED.OBJ','DATA.OBJ','LINK.RC','CXO-LORD.DLL'):
  (p/stale).unlink(missing_ok=True)

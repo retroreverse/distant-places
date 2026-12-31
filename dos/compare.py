@@ -1,15 +1,16 @@
 """Report literal file differences from the original Distant Places 1.2D DLL."""
+import os
 from collections import Counter
 from hashlib import sha256
 from pathlib import Path
 import sys
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path.home().joinpath('agent/dedos')
+ROOT = Path(os.environ.get('RETRO_WORKSPACE', '.'))
 sys.path.insert(0, str(ROOT / 'tools/ne16'))
 from ne_parse import parse  # noqa: E402
 
-TARGET = Path.home().joinpath('agent/dedos') / 'research/wg2-dos-harness/modules/CXO-LORD-d2253921/CXO-LORD.DLL'
+TARGET = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/wg2-dos-harness/modules/CXO-LORD-d2253921/CXO-LORD.DLL'
 BUILT = HERE / 'CXO-LORD.DLL'
 expected = 'd225392185f8975fb58e1ed1b5579be80e93095c3e4c9953c72cd7f27fdcf842'
 a, b = TARGET.read_bytes(), BUILT.read_bytes()

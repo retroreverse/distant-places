@@ -5,8 +5,8 @@ import subprocess
 import time
 
 HERE = Path(__file__).resolve().parent
-BC = Path.home().joinpath('agent/dedos/research/nt-gsbl/toolchain/BC5')
-FAKETIME_LIB = Path.home().joinpath('agent/dedos/research/elwynor-rebuilds/ezedmpst/classic/EZEDMPST/libfaketime.so.1')
+BC = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/nt-gsbl/toolchain/BC5'
+FAKETIME_LIB = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/elwynor-rebuilds/ezedmpst/classic/EZEDMPST/libfaketime.so.1'
 PREFIX = HERE / 'faketime-final-prefix'
 
 def win(path):

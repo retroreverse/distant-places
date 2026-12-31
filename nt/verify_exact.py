@@ -9,7 +9,7 @@ import subprocess
 HERE = Path(__file__).resolve().parent
 TARGET = Path(os.environ.get(
     'DP_NT_DLL',
-    '/home/retroreverse/agent/dedos/research/nextgen-bbs/linux-live/byo-all/dp-extracted/CWD_LORD.DLL'))
+    os.path.join(os.environ.get('RETRO_WORKSPACE', '.'), 'research/nextgen-bbs/linux-live/byo-all/dp-extracted/CWD_LORD.DLL')))
 CANDIDATE = HERE / 'cwd_lord.DLL'
 
 target = TARGET.read_bytes()

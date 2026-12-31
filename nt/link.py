@@ -9,10 +9,10 @@ import subprocess
 import sys
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path.home().joinpath('agent/dedos')
-BC = Path.home().joinpath('agent/dedos/research/nt-gsbl/toolchain/BC5')
-SDK = Path.home().joinpath('agent/dedos/research/wg32x-patches/b/t/c5/gen')
-GAL = Path.home().joinpath('agent/dedos/research/elwynor-rebuilds/ezeglobs/build/nt-sdk/galgsbl.lib')
+ROOT = Path(os.environ.get('RETRO_WORKSPACE', '.'))
+BC = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/nt-gsbl/toolchain/BC5'
+SDK = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/wg32x-patches/b/t/c5/gen'
+GAL = Path(os.environ.get('RETRO_WORKSPACE', '.')) / 'research/elwynor-rebuilds/ezeglobs/build/nt-sdk/galgsbl.lib'
 
 def win(path):
     return 'Z:' + str(path.resolve()).replace('/', '\\')
