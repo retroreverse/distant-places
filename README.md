@@ -28,11 +28,11 @@ python3 build.py --target utils  # support utilities only
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
 
-## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+## Historical Bugs & DOS/NT Notes
 
-> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+> Original quirks are preserved on the `byte-exact` tag; all applied fixes are listed under **Release Notes** below.
 
-- **Obsidian DOS vs. NT Audit Findings (P0/P1/P2):**
+- **DOS vs. NT Audit Notes:**
   - **P1 (DOS `F1`, fixed in NT):** 16-bit player-record seek offset wraps at index 278 (corrupting file).
   - **P1 (Shared `S1`/`S2`/`S9`):** Per-user VDA transfer exceeds allocation by 3 bytes; stale `IGMLIST.DAT` registration triples accumulate; zero-divisor/remainder paths.
   - **NT regression:** Signedness bug can reset daily quotas on high-bit date stamps.
