@@ -2,7 +2,6 @@
 #include "nt.h"
 /*
  * Convert a string to lower case in place.
- * Original address: 0x00408254.
  */
 char *lcase(char *text)
 {

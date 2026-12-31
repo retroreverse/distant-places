@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Dispatch player input for scripts, menus, and sysop settings.
- * Original address: 0x00401B7B.
  */
 short game_input(void)
 {

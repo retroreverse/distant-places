@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Open a script, read its title, and schedule its first status callback.
- * Original address: 0x00403C9A.
  */
 void start_script(char *fname, char *label, short save_state)
 {

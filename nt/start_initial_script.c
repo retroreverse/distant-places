@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Clear the saved caller and enter the initial menu script.
- * Original address: 0x00406C8C.
  */
 void start_initial_script()
 {

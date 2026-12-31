@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Copy one numbered script string to another.
- * Original address: 0x004065FF.
  */
 void copy_script_string(char *text)
 {

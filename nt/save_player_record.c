@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Write the current player record back to the calling LORD module.
- * Original address: 0x00406CDD.
  */
 void save_player_record(void)
 {

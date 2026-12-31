@@ -2,7 +2,6 @@
 #include "nt.h"
 /*
  * Remove LORD color markers and their following color bytes.
- * Original address: 0x004081A6.
  */
 char *removecolor(char *text)
 {

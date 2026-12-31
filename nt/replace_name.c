@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Test whether a script string ends with the supplied text.
- * Original address: 0x00407B38.
  */
 short replace_name(char *text)
 {

@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Write the sysop settings in the format accepted by the loader.
- * Original address: 0x00406EF6.
  */
 void save_sysop_settings(void)
 {

@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Map a LORD color digit to an ANSI color, including bright colors.
- * Original address: 0x00403664.
  */
 short color16(short input)
 {

@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Read module options and enumerate the available IGM scripts.
- * Original address: 0x0040370E.
  */
 short load_configuration(void)
 {

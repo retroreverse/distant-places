@@ -2,7 +2,6 @@
 #include "nt.h"
 /*
  * Capitalize each space-delimited word and lower-case its remaining letters.
- * Original address: 0x0040834D.
  */
 char *mcase(char *text)
 {

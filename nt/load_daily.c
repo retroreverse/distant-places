@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Load the daily record and reset trips when the host date has advanced.
- * Original address: 0x004015CB.
  */
 void load_daily(short index)
 {

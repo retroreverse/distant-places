@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Calculate the experience reward from the LORD level threshold.
- * Original address: 0x00406072.
  */
 long experience_reward_for_level(short level)
 {

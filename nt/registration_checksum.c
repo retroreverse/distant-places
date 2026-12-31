@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Format the checksum used by the existing registration settings check.
- * Original address: 0x00406FA4.
  */
 char *registration_checksum(char *text, short first, short second, short third)
 {

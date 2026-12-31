@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Compare a script string with literal text or another STRING slot.
- * Original address: 0x00406884.
  */
 short compare_script_strings(char *text)
 {

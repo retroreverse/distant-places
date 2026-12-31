@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Format a signed game value with thousands separators.
- * Original address: 0x004076CD.
  */
 char *comma_number(long value)
 {

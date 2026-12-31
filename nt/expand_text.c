@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Translate LORD color markup while tracking foreground and background.
- * Original address: 0x00402B23.
  */
 char *expand_text(char *text, short force)
 {

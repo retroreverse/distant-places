@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Test whether a script string begins with the supplied text.
- * Original address: 0x00407D49.
  */
 short append_name(char *text)
 {

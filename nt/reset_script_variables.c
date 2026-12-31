@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Clear the script values, strings, and saved caller state.
- * Original address: 0x00403F6E.
  */
 void reset_script_variables()
 {

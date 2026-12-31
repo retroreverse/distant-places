@@ -2,7 +2,6 @@
 #include "nt.h"
 /*
  * Upper-case the string, then lower-case its vowels.
- * Original address: 0x004082AA.
  */
 char *ocase(char *text)
 {

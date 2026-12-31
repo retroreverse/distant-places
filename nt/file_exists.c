@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Probe a file without keeping its stream open.
- * Original address: 0x004011BC.
  */
 short file_exists(char *path)
 {

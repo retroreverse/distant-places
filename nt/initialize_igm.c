@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Register the IGM and prepare its shared buffers and settings.
- * Original address: 0x0040165B.
  */
 void initialize_igm(void)
 {

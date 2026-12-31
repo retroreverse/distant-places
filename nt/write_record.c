@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Write one LORD player or daily record at its indexed position.
- * Original address: 0x00401521.
  */
 void write_record(void *record, char *path, short index)
 {

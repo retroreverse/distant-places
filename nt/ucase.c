@@ -2,7 +2,6 @@
 #include "nt.h"
 /*
  * Convert a string to upper case in place.
- * Original address: 0x004081FE.
  */
 char *ucase(char *text)
 {

@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Append text to the requested file.
- * Original address: 0x004011E4.
  */
 void append_file(char *text, char *path)
 {

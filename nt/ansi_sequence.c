@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Build the ANSI sequence for the requested color and intensity.
- * Original address: 0x00403432.
  */
 char *ansi_sequence(short foreground, short background, short intensity)
 {

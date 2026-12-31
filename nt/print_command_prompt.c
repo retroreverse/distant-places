@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Print the prompt for the current menu, script input, or sysop field.
- * Original address: 0x00406A95.
  */
 void print_command_prompt()
 {

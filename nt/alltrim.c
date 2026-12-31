@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Trim whitespace at both ends of a string.
- * Original address: 0x0040816B.
  */
 char *alltrim(char *text)
 {

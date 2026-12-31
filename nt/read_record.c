@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Read one LORD player or daily record at its indexed position.
- * Original address: 0x00401576.
  */
 void read_record(void *record, char *path, short index)
 {

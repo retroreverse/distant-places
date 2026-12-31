@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Calculate the randomized gold reward for a LORD level.
- * Original address: 0x00405FC8.
  */
 long gold_reward_for_level(short level)
 {

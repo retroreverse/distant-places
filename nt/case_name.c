@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Apply the requested case conversion to a script STRING slot.
- * Original address: 0x004079E2.
  */
 void case_name(char *text, short mode)
 {

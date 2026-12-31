@@ -11,7 +11,6 @@ extern void execute_value_command(char *), copy_script_string(char *), assign_sc
     slice_script_string(char *);
 /*
  * Dispatch slash commands or print an ordinary script line.
- * Original address: 0x0040458B.
  */
 short execute_script_line(char *text)
 {

@@ -178,7 +178,6 @@ char * DP_ENTRY alltrim(char *);
 #define b_08ad (*((unsigned char *)&player.pl_class))
 /*
  * Clear the saved caller and enter the initial menu script.
- * Original address: 02:605E.
  */
 void DP_ENTRY start_initial_script(void)
 {
@@ -191,7 +190,6 @@ void DP_ENTRY start_initial_script(void)
 
 /*
  * Read the sysop settings and clamp the daily trip limit.
- * Original address: 02:60B4.
  */
 void DP_ENTRY load_sysop_settings(void)
 {
@@ -225,7 +223,6 @@ void DP_ENTRY load_sysop_settings(void)
 
 /*
  * Write the sysop settings in the format accepted by the loader.
- * Original address: 02:62CB.
  */
 void DP_ENTRY save_sysop_settings(void)
 {
@@ -242,7 +239,6 @@ void DP_ENTRY save_sysop_settings(void)
 
 /*
  * Format the checksum used by the existing registration settings check.
- * Original address: 02:6386.
  */
 char * DP_ENTRY registration_checksum(char *text, int first, int second, int third)
 {
@@ -284,7 +280,6 @@ char * DP_ENTRY registration_checksum(char *text, int first, int second, int thi
 
 /*
  * Check the current settings and display the sysop editing menu.
- * Original address: 02:6511.
  */
 void DP_ENTRY show_sysop_settings(void)
 {
@@ -317,7 +312,6 @@ void DP_ENTRY show_sysop_settings(void)
 
 /*
  * Display the player's LORD statistics and current script location.
- * Original address: 02:669E.
  */
 void DP_ENTRY show_player_statistics(void)
 {
@@ -382,7 +376,6 @@ void DP_ENTRY show_player_statistics(void)
 
 /*
  * Format a signed game value with thousands separators.
- * Original address: 02:6AE3.
  */
 char * DP_ENTRY comma_number(long value)
 {
@@ -416,7 +409,6 @@ char * DP_ENTRY comma_number(long value)
 
 /*
  * Format the host's current date for a script substitution.
- * Original address: 02:6BEF.
  */
 char * DP_ENTRY date_text(void)
 {
@@ -427,7 +419,6 @@ char * DP_ENTRY date_text(void)
 
 /*
  * Format the host's current time for a script substitution.
- * Original address: 02:6C20.
  */
 char * DP_ENTRY time_text(void)
 {
@@ -451,7 +442,6 @@ char * DP_ENTRY time_text(void)
 
 /*
  * Trim the numbered STRING slot selected by the script command.
- * Original address: 02:6D04.
  */
 void DP_ENTRY trim_name(char *text)
 {
@@ -472,7 +462,6 @@ void DP_ENTRY trim_name(char *text)
 
 /*
  * Remove LORD color markup from the selected STRING slot.
- * Original address: 02:6D8E.
  */
 void DP_ENTRY strip_name_color(char *text)
 {
@@ -493,7 +482,6 @@ void DP_ENTRY strip_name_color(char *text)
 
 /*
  * Apply the requested case conversion to a script STRING slot.
- * Original address: 02:6E18.
  */
 void DP_ENTRY case_name(char *text, int mode)
 {
@@ -528,7 +516,6 @@ void DP_ENTRY case_name(char *text, int mode)
 
 /*
  * Test whether a script string ends with the supplied text.
- * Original address: 02:6F6B.
  */
 int DP_ENTRY replace_name(char *text)
 {
@@ -570,7 +557,6 @@ int DP_ENTRY replace_name(char *text)
 
 /*
  * Test whether a script string begins with the supplied text.
- * Original address: 02:7197.
  */
 int DP_ENTRY append_name(char *text)
 {
@@ -612,7 +598,6 @@ int DP_ENTRY append_name(char *text)
 
 /*
  * Test whether the supplied text occurs inside a script string.
- * Original address: 02:73C3.
  */
 int DP_ENTRY prepend_name(char *text)
 {
@@ -654,7 +639,6 @@ int DP_ENTRY prepend_name(char *text)
 
 /*
  * Trim whitespace at both ends of a string.
- * Original address: 02:75EF.
  */
 char * DP_ENTRY alltrim(char *text)
 {
@@ -670,7 +654,6 @@ char * DP_ENTRY alltrim(char *text)
 
 /*
  * Remove LORD color markers and their following color bytes.
- * Original address: 02:764B.
  */
 char DP_FAR * DP_FAR _loadds removecolor(char DP_FAR *text)
 {
@@ -694,7 +677,6 @@ char DP_FAR * DP_FAR _loadds removecolor(char DP_FAR *text)
 
 /*
  * Convert a string to upper case in place.
- * Original address: 02:76BB.
  */
 char DP_FAR * DP_FAR _loadds ucase(char DP_FAR *text)
 {
@@ -710,7 +692,6 @@ char DP_FAR * DP_FAR _loadds ucase(char DP_FAR *text)
 
 /*
  * Convert a string to lower case in place.
- * Original address: 02:772B.
  */
 char DP_FAR * DP_FAR _loadds lcase(char DP_FAR *text)
 {
@@ -726,7 +707,6 @@ char DP_FAR * DP_FAR _loadds lcase(char DP_FAR *text)
 
 /*
  * Upper-case the string, then lower-case its vowels.
- * Original address: 02:779B.
  */
 char * DP_ENTRY ocase(char *text)
 {
@@ -749,7 +729,6 @@ char * DP_ENTRY ocase(char *text)
 
 /*
  * Capitalize each space-delimited word and lower-case its remaining letters.
- * Original address: 02:7858.
  */
 char DP_FAR * DP_FAR _loadds mcase(char DP_FAR *text)
 {

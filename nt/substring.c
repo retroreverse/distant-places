@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Copy the inclusive character range used by script command operands.
- * Original address: 0x00404537.
  */
 char *substring(char *text, short first, short last)
 {

@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Remove LORD color markup from the selected STRING slot.
- * Original address: 0x00407966.
  */
 void strip_name_color(char *text)
 {

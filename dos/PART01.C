@@ -431,7 +431,6 @@ extern FILE far *config_file_storage;
 #define destination_position (*((struct position_words *)&session.ss_destination_position))
 /*
  * Append one character and restore the string terminator.
- * Original address: 02:0000.
  */
 void DP_ENTRY append_character(char far *text, char ch)
 {
@@ -446,7 +445,6 @@ void DP_ENTRY append_character(char far *text, char ch)
 
 /*
  * Copy the length-prefixed LORD name into a C string.
- * Original address: 02:0038.
  */
 char far * DP_ENTRY copy_prefix(char far *dest, unsigned char count, char far *source)
 {
@@ -458,7 +456,6 @@ char far * DP_ENTRY copy_prefix(char far *dest, unsigned char count, char far *s
 
 /*
  * Copy a string and return its length as a game integer.
- * Original address: 02:0070.
  */
 int DP_ENTRY copy_length(char far *dest, char far *source)
 {
@@ -469,7 +466,6 @@ int DP_ENTRY copy_length(char far *dest, char far *source)
 
 /*
  * Probe a file without keeping its stream open.
- * Original address: 02:00A2.
  */
 int DP_ENTRY file_exists(char far *path)
 {
@@ -483,7 +479,6 @@ int DP_ENTRY file_exists(char far *path)
 
 /*
  * Append text to the requested file.
- * Original address: 02:00E8.
  */
 void DP_ENTRY append_file(char far *text, char far *path)
 {
@@ -499,7 +494,6 @@ void DP_ENTRY append_file(char far *text, char far *path)
 
 /*
  * Replace case-insensitive matches, restarting after each replacement.
- * Original address: 02:016E.
  */
 void DP_ENTRY replace_text(char far *find, char far *replacement, char far *text)
 {
@@ -551,7 +545,6 @@ replace_match:
 
 /*
  * Store this player's daily trip count and date.
- * Original address: 02:0441.
  */
 void DP_ENTRY save_daily(int index)
 {
@@ -569,7 +562,6 @@ void DP_ENTRY save_daily(int index)
 
 /*
  * Write one LORD player or daily record at its indexed position.
- * Original address: 02:04C0.
  */
 void DP_ENTRY write_record(void far *record, char far *path, int index)
 {
@@ -590,7 +582,6 @@ void DP_ENTRY write_record(void far *record, char far *path, int index)
 
 /*
  * Read one LORD player or daily record at its indexed position.
- * Original address: 02:0549.
  */
 void DP_ENTRY read_record(void far *record, char far *path, int index)
 {
@@ -611,7 +602,6 @@ void DP_ENTRY read_record(void far *record, char far *path, int index)
 
 /*
  * Load the daily record and reset trips when the host date has advanced.
- * Original address: 02:05D2.
  */
 void DP_ENTRY load_daily(int index)
 {
@@ -634,7 +624,6 @@ void DP_ENTRY load_daily(int index)
 
 /*
  * Register the IGM and prepare its shared buffers and settings.
- * Original address: 02:0675.
  */
 void DP_ENTRY initialize_igm(void)
 {
@@ -712,7 +701,6 @@ void DP_ENTRY initialize_igm(void)
 
 /*
  * Hand the player back to the calling LORD module.
- * Original address: 02:0A8A.
  */
 int DP_ENTRY enter_external(void)
 {
@@ -749,7 +737,6 @@ int DP_ENTRY enter_external(void)
 #pragma option -Od
 /*
  * Dispatch player input for scripts, menus, and sysop settings.
- * Original address: 02:0BC0.
  */
 int DP_ENTRY game_input(void)
 {
@@ -1130,7 +1117,6 @@ int DP_ENTRY game_input(void)
 #pragma option -k-
 /*
  * Leave the module's finish callback empty.
- * Original address: 02:1BB0.
  */
 void far idle_callback(void)
 {
@@ -1141,7 +1127,6 @@ void far idle_callback(void)
 
 /*
  * Expand color markup before sending text to the host.
- * Original address: 02:1BB5.
  */
 void DP_ENTRY print_expanded(char far *text)
 {
@@ -1154,7 +1139,6 @@ void DP_ENTRY print_expanded(char far *text)
 #pragma option -a-
 /*
  * Translate LORD color markup while tracking foreground and background.
- * Original address: 02:1BF4.
  */
 char far * DP_ENTRY expand_text(char far *text, int force)
 {
@@ -1347,7 +1331,6 @@ char far * DP_ENTRY expand_text(char far *text, int force)
 #pragma option -a
 /*
  * Build the ANSI sequence for the requested color and intensity.
- * Original address: 02:2412.
  */
 char far * DP_ENTRY ansi_sequence(int foreground, int background, int intensity)
 {
@@ -1382,7 +1365,6 @@ char far * DP_ENTRY ansi_sequence(int foreground, int background, int intensity)
 
 /*
  * Map a LORD color digit to an ANSI base color.
- * Original address: 02:2633.
  */
 int far color8(int input)
 {
@@ -1403,7 +1385,6 @@ int far color8(int input)
 
 /*
  * Map a LORD color digit to an ANSI color, including bright colors.
- * Original address: 02:2680.
  */
 int far color16(int input)
 {
@@ -1437,7 +1418,6 @@ struct configuration_file_flags {
 
 /*
  * Read module options and enumerate the available IGM scripts.
- * Original address: 02:270D.
  */
 int DP_ENTRY load_configuration(void)
 {
@@ -1525,7 +1505,6 @@ int DP_ENTRY load_configuration(void)
 
 /*
  * Remove control characters from script and configuration text.
- * Original address: 02:2B7B.
  */
 char far * DP_ENTRY printable_text(char far *text)
 {

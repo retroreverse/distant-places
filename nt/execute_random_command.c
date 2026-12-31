@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Choose a random label or assign a random value to VAL1.
- * Original address: 0x00405E6D.
  */
 short execute_random_command(char *text)
 {

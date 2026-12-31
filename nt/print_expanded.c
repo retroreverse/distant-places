@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Expand color markup before sending text to the host.
- * Original address: 0x00402AE7.
  */
 void print_expanded(char *text)
 {

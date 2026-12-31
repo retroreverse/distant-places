@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Resume execution until input, a wait, or the line budget stops it.
- * Original address: 0x0040401C.
  */
 void continue_script(void)
 {

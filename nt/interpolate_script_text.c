@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Expand pipe substitutions from player data and script variables.
- * Original address: 0x004059AE.
  */
 char *interpolate_script_text(char *text)
 {

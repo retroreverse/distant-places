@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Format the host's current time for a script substitution.
- * Original address: 0x004077F3.
  */
 char *time_text(void)
 {

@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Remove control characters from script and configuration text.
- * Original address: 0x00403B5F.
  */
 char *printable_text(char *text)
 {

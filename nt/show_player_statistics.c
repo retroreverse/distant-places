@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Display the player's LORD statistics and current script location.
- * Original address: 0x004072C4.
  */
 void show_player_statistics(void)
 {

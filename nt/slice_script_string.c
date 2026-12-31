@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Replace STRING1 with the range selected by /MID.
- * Original address: 0x00406763.
  */
 void slice_script_string(char *text)
 {

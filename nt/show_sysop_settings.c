@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Check the current settings and display the sysop editing menu.
- * Original address: 0x00407117.
  */
 void show_sysop_settings(void)
 {

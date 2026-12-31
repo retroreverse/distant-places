@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Test whether the supplied text occurs inside a script string.
- * Original address: 0x00407F5A.
  */
 short prepend_name(char *text)
 {

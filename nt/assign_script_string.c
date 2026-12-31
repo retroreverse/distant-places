@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Assign literal text to a numbered script string.
- * Original address: 0x00406686.
  */
 void assign_script_string(char *text)
 {

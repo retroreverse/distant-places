@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Store this player's daily trip count and date.
- * Original address: 0x004014C3.
  */
 void save_daily(short index)
 {

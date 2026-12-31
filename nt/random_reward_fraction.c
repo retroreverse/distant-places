@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Choose an inclusive percentage and apply it to the reward amount.
- * Original address: 0x00405F54.
  */
 long random_reward_fraction(long amount, float low, float high)
 {

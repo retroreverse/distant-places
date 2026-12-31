@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Apply a script assignment or arithmetic operation to a VAL slot.
- * Original address: 0x00406118.
  */
 void execute_value_command(char *text)
 {

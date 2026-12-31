@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Compare script values and select the failure label on a mismatch.
- * Original address: 0x004063CC.
  */
 short execute_value_comparison(char *text)
 {

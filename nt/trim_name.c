@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Trim the numbered STRING slot selected by the script command.
- * Original address: 0x004078EA.
  */
 void trim_name(char *text)
 {

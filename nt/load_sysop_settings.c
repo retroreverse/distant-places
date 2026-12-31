@@ -2,7 +2,6 @@
 #include "part03.h"
 /*
  * Read the sysop settings and clamp the daily trip limit.
- * Original address: 0x00406D37.
  */
 void load_sysop_settings(void)
 {

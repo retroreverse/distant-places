@@ -2,7 +2,6 @@
 #include "part02.h"
 /*
  * Save player, script, and daily state in this user's volatile area.
- * Original address: 0x00403BA4.
  */
 void save_session_state()
 {

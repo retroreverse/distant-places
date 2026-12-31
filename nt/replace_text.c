@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Replace case-insensitive matches, restarting after each replacement.
- * Original address: 0x00401263.
  */
 void replace_text(char *find, char *replacement, char *text)
 {

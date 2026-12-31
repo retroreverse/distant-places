@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Hand the player back to the calling LORD module.
- * Original address: 0x00401A82.
  */
 short enter_external(void)
 {

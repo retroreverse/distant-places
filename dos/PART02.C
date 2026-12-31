@@ -296,7 +296,6 @@ void DP_ENTRY slice_script_string(char far *);
 #define compare_command_view ((char *)&compare_command)
 /*
  * Save player, script, and daily state in this user's volatile area.
- * Original address: 02:2BD1.
  */
 void DP_ENTRY save_session_state()
 {
@@ -311,7 +310,6 @@ void DP_ENTRY save_session_state()
 
 /*
  * Restore player, script, and daily state for the active user.
- * Original address: 02:2C5A.
  */
 void DP_ENTRY load_session_state()
 {
@@ -326,7 +324,6 @@ void DP_ENTRY load_session_state()
 
 /*
  * Open a script, read its title, and schedule its first status callback.
- * Original address: 02:2CE3.
  */
 void DP_ENTRY start_script(char far *fname, char far *label, int save_state)
 {
@@ -387,7 +384,6 @@ void DP_ENTRY start_script(char far *fname, char far *label, int save_state)
 
 /*
  * Clear the script values, strings, and saved caller state.
- * Original address: 02:2FF8.
  */
 void DP_ENTRY reset_script_variables()
 {
@@ -415,7 +411,6 @@ void DP_ENTRY reset_script_variables()
 #pragma option -Ob
 /*
  * Resume execution until input, a wait, or the line budget stops it.
- * Original address: 02:30DA.
  */
 void DP_ENTRY continue_script()
 {
@@ -565,7 +560,6 @@ void DP_ENTRY continue_script()
 
 /*
  * Print the script prompt after a rejected script header.
- * Original address: 02:3641.
  */
 void DP_ENTRY print_script_prompt()
 {
@@ -576,7 +570,6 @@ void DP_ENTRY print_script_prompt()
 
 /*
  * Copy the inclusive character range used by script command operands.
- * Original address: 02:3659.
  */
 char far * DP_ENTRY substring(char far *text, int first, int last)
 {
@@ -601,7 +594,6 @@ char far * DP_ENTRY substring(char far *text, int first, int last)
 #pragma option -Ob -Oe
 /*
  * Dispatch slash commands or print an ordinary script line.
- * Original address: 02:36C1.
  */
 int DP_ENTRY execute_script_line(char far *text)
 {
@@ -880,7 +872,6 @@ int DP_ENTRY execute_script_line(char far *text)
 #pragma option -Ob
 /*
  * Expand pipe substitutions from player data and script variables.
- * Original address: 02:4978.
  */
 char far * DP_ENTRY interpolate_script_text(char far *text)
 {
@@ -991,7 +982,6 @@ char far * DP_ENTRY interpolate_script_text(char far *text)
 #pragma option -O-b
 /*
  * Choose a random label or assign a random value to VAL1.
- * Original address: 02:5020.
  */
 int DP_ENTRY execute_random_command(char far *text)
 {
@@ -1018,7 +1008,6 @@ int DP_ENTRY execute_random_command(char far *text)
 
 /*
  * Choose an inclusive percentage and apply it to the reward amount.
- * Original address: 02:5109.
  */
 long DP_ENTRY random_reward_fraction(long amount, float low, float high)
 {
@@ -1037,7 +1026,6 @@ long DP_ENTRY random_reward_fraction(long amount, float low, float high)
 
 /*
  * Calculate the randomized gold reward for a LORD level.
- * Original address: 02:517F.
  */
 long DP_ENTRY gold_reward_for_level(int argument)
 {
@@ -1065,7 +1053,6 @@ long DP_ENTRY gold_reward_for_level(int argument)
 
 /*
  * Calculate the experience reward from the LORD level threshold.
- * Original address: 02:527D.
  */
 long DP_ENTRY experience_reward_for_level(int argument)
 {
@@ -1094,7 +1081,6 @@ long DP_ENTRY experience_reward_for_level(int argument)
 
 /*
  * Apply a script assignment or arithmetic operation to a VAL slot.
- * Original address: 02:5383.
  */
 void DP_ENTRY execute_value_command(char far *text)
 {
@@ -1174,7 +1160,6 @@ void DP_ENTRY execute_value_command(char far *text)
 
 /*
  * Compare script values and select the failure label on a mismatch.
- * Original address: 02:568F.
  */
 int DP_ENTRY execute_value_comparison(char far *text)
 {
@@ -1273,7 +1258,6 @@ int DP_ENTRY execute_value_comparison(char far *text)
 
 /*
  * Copy one numbered script string to another.
- * Original address: 02:591C.
  */
 void DP_ENTRY copy_script_string(char far *text)
 {
@@ -1297,7 +1281,6 @@ void DP_ENTRY copy_script_string(char far *text)
 
 /*
  * Assign literal text to a numbered script string.
- * Original address: 02:59B6.
  */
 void DP_ENTRY assign_script_string(char far *text)
 {
@@ -1319,7 +1302,6 @@ void DP_ENTRY assign_script_string(char far *text)
 
 /*
  * Replace STRING1 with the range selected by /MID.
- * Original address: 02:5AA3.
  */
 void DP_ENTRY slice_script_string(char far *text)
 {
@@ -1350,7 +1332,6 @@ void DP_ENTRY slice_script_string(char far *text)
 
 /*
  * Compare a script string with literal text or another STRING slot.
- * Original address: 02:5BDA.
  */
 int DP_ENTRY compare_script_strings(char far *text)
 {
@@ -1387,7 +1368,6 @@ int DP_ENTRY compare_script_strings(char far *text)
 
 /*
  * Print the prompt for the current menu, script input, or sysop field.
- * Original address: 02:5E06.
  */
 void DP_ENTRY print_command_prompt()
 {
@@ -1429,7 +1409,6 @@ void DP_ENTRY print_command_prompt()
 
 /*
  * Write the current player record back to the calling LORD module.
- * Original address: 02:5FF9.
  */
 void DP_ENTRY save_player_record()
 {

@@ -2,7 +2,6 @@
 #include "part01.h"
 /*
  * Map a LORD color digit to an ANSI base color.
- * Original address: 0x0040360A.
  */
 short color8(short input)
 {
